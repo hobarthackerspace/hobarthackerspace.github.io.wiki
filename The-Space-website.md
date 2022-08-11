@@ -6,3 +6,4 @@ If you aren't familiar with Markdown, fuss not - there are lots of guides and WY
 
 Each page file has a section at the top (the "Front matter") which provides critical metadata: the page title, rendering template and location within the site.
 
+more to come ...
