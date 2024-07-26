@@ -9,7 +9,7 @@ You can edit or add files in this directory. To publish your changes, you need t
 ## The site directory structure
 The site directory follows the standard Jekyll structure. See [jekyllrb.com/docs/structure/](https://jekyllrb.com/docs/structure/) for details.
 
-The majority of the site's web pages are beneath the `_pages` directory, and the struture of that directory follows the struture of the website's pages. Webpage imeages, attached documents and other files that are linked to or included on pages are stored in the `assets` directory.
+The majority of the site's web pages are beneath the `_pages` directory, and the structure of that directory follows the struture of the website's pages. Webpage images, attached documents and other files that are linked to or included on pages are stored in subdirectories of the `assets` directory.
 
 
 ## Editing or creating pages
