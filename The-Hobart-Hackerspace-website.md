@@ -2,10 +2,12 @@
 The site is a static pages site, running on GitHub Pages and built using Jekyll with the "minimal-mistakes" theme.
 
 ## The site repository
-The files that make up the website are all kept in this `git` repository. If you want to add to the site or change anything, clone a copy of the repository in the usual Github manner. The usual way to do that it so execute from the command line the command: `git clone git@github.com:hobarthackerspace/hobarthackerspace.github.io.git` and then open the directory that is created.
+The files that make up the website are all kept in this _Github_ repository. If you want to add to the site or change anything, clone a copy of the repository in the usual _Github_ manner. The usual way to do that it so execute from the command line the command: `git clone git@github.com:hobarthackerspace/hobarthackerspace.github.io.git` and then open the directory that is created.
+
+You can edit or add files in this directory. To publish your changes, you need to commit the changes to you local repository anad then push them to the "main" branch on the Github site.
 
 ## The site directory structure
-The site directory follows the standard Jekyll structure. See xxx for details.
+The site directory follows the standard Jekyll structure. See [jekyllrb.com/docs/structure/](https://jekyllrb.com/docs/structure/) for details.
 
 ## Editing or creating pages
 Pages are laid out using Markdown (as is this wiki). 
