@@ -1,6 +1,10 @@
 # The site
 The site is a static pages site, running on GitHub Pages and built using Jekyll with the "minimal-mistakes" theme.
 
+## The site repository
+The files that make up the website are all kept in this `git` repository. If you want to add to the site or change anything, clone a copy of the repository in the usual Github manner. So 
+
+
 Pages are laid out using Markdown (as is this wiki). 
 If you aren't familiar with Markdown, fuss not - there are lots of guides and WYSIWYG editors available, plus there's a great tool ("[pandoc](https://pandoc.org/MANUAL.html)") which will convert (almost) any common word processor output to Markdown.
 
